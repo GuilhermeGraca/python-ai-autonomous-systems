@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Java
+*.class
+
+# Ambientes Locais / IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Ficheiros de log e ambiente
+*.log
+# .env # comentado para manter o PYTHONPATH se alguem clonar, se preferires podes ignorar.
