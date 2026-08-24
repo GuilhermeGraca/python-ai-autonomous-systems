@@ -54,7 +54,11 @@
 ## About The Project
 
 <div align="center">
-  <video src="./preview/vidDemoSimulador4agente.mp4" width="800" controls></video>
+
+
+https://github.com/user-attachments/assets/148cd4b2-4f16-428f-9b6e-51f1f60e3853
+
+
   <p><em>Demonstration of a deliberative agent navigating a complex maze. The agent evaluates the environment, formulates a sequence of optimal actions using State-Space Search, and executes its plan step-by-step to reach the final goal.</em></p>
   <br />
   <p align="center">
@@ -104,7 +108,11 @@ In the final phase of the project, a fully deliberative architecture was develop
 *(The deterministic pathfinding behavior of a deliberative agent can be seen in the featured video at the top of this page).*
 
 <div align="center">
-  <video src="./preview/vidDemoSimulador4agenteDelibPDM.mp4" width="600" controls></video>
+
+
+https://github.com/user-attachments/assets/01fd0e04-7466-40e2-8634-8b29854ab288
+
+
   <p><em>This simulation displays the agent utilizing Markov Decision Processes. A utility map and a policy vector field are generated across the grid, allowing the agent to continuously adapt its next move to maximize the expected reward, safely guiding it to its target even if unexpected transitions occur.</em></p>
   <br />
   <img src="preview/arq_deliberativa.png" alt="Deliberative Architecture Diagram" width="600" style="border-radius: 8px;">
@@ -122,7 +130,11 @@ The third part shifted focus towards deliberative architectures, providing the a
 To evaluate the efficiency of these algorithms, they were tested against a **Counting Problem**. In this problem, the agent's "state" is a number (e.g., `0`), and it must reach a target number (e.g., `9`) by applying mathematical increments (e.g., `+1`, `+2`, `-1`). The search algorithms navigate the possible mathematical combinations (the state-space) until they find a sequence of increments that hits the target.
 
 <div align="center">
-  <video src="./preview/demoOutputProblemaContagemMecanismosProcura.mp4" width="600" controls></video>
+
+
+https://github.com/user-attachments/assets/05166b82-718c-4984-9840-bed61146d60c
+
+
   <p><em>The video presents a terminal output comparing the execution of the various search algorithms resolving the Counting Problem. It highlights the differences in time complexity, memory usage (space complexity), number of expanded nodes, and path optimality, proving why informed searches like A* often yield the most balanced and efficient results.</em></p>
   <br />
   <img src="preview/graph_search.png" alt="State Space Search Graph" width="600" style="border-radius: 8px;">
@@ -138,7 +150,11 @@ To evaluate the efficiency of these algorithms, they were tested against a **Cou
 The second iteration migrated to **Python** and deepened the complexity of reactive architectures. It introduced the concept of compound behaviors using mechanisms like subsumption and dynamic priority hierarchies, allowing the agent to deal with conflicting goals in a dynamic world.
 
 <div align="center">
-  <video src="./preview/vidDemoSimulador1agenteReact.mp4" width="600" controls></video>
+
+
+https://github.com/user-attachments/assets/1d5f1f2e-9943-4d77-b4b6-1c6b817907b1
+
+
   <p><em>This video demonstrates the Python-based reactive agent operating in a 2D grid. The agent reacts to multiple simultaneous stimuli: it actively seeks out targets (green blocks) while concurrently avoiding obstacles (gray walls). Its behavior is dictated by a priority-based action selection mechanism, preventing it from getting stuck and keeping it moving fluidly.</em></p>
 </div>
 
@@ -151,7 +167,11 @@ The second iteration migrated to **Python** and deepened the complexity of react
 The first part of the project focuses on the introduction to intelligent agents and their environment, developed in **Java**. Utilizing core Software Engineering principles—such as abstraction, modularization, and object-oriented design—a state machine was built to handle a basic perception-action cycle.
 
 <div align="center">
-  <video src="./preview/jogoJavaVidDemo.mp4" width="600" controls></video>
+
+
+https://github.com/user-attachments/assets/ec70ab65-cdaa-4e2d-a358-5705035779ff
+
+
   <p><em>In this video, a text-based Java agent interacts with a simulated environment via terminal inputs. Based on specific environmental stimuli (like hearing a noise or spotting an animal), the agent immediately triggers an associated reaction, showcasing a purely reactive architecture without any internal memory or planning capabilities.</em></p>
 </div>
 
