@@ -65,7 +65,9 @@
 
 This repository contains **Autonomous Agents AI Simulation**, an academic project developed for the *Inteligência Artificial para Sistemas Autónomos* course at **ISEL (Instituto Superior de Engenharia de Lisboa)**. 
 
-> **Note:** All the code in this repository was written by me, but the entire development process was guided by the professor throughout the semester, mainly based on sequential, structural, and class UML diagrams provided during the lectures.
+> 🇵🇹 **Documentação em Português:** A full, comprehensive academic report detailing the entire theoretical background, architecture, and implementation of this project is available in Portuguese here: [**academic_documentation/Relatório_IASA_51827.pdf**](./academic_documentation/Relatório_IASA_51827.pdf).
+
+> **Note on Authorship:** The vast majority of the codebase was developed from scratch by me, including the core logic, state-space search algorithms, and Markov Decision Processes within the `lib` package. The development process was guided by the professor (Luís Morgado) using sequential, structural, and class UML diagrams. The only pieces of code provided by the professor are explicitly marked with `@author: Luís Morgado` in the source code (primarily the `sae` graphical simulation environment interface).
 
 The primary goal of this project is to explore and implement different artificial intelligence architectures. It covers basic stimulus-response reactive behaviors and advances to deliberative planning using state-space search and Markov Decision Processes. 
 
